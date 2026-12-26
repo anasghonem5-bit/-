@@ -1,0 +1,6 @@
+{
+  "name": "رفيق المسلم",
+  "description": "تطبيق إسلامي متكامل باللغة العربية بتصميم عصري يدعم RTL بالكامل مع مواقيت الصلاة، الأذكار، المسبحة الإلكترونية، والقرآن الكريم.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

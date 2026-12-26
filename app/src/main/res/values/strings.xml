@@ -1,0 +1,101 @@
+<resources>
+    <string name="app_name">رفيق المسلم</string>
+    <string name="app_tagline">رفيقك اليومي للذكر والقرآن ومواقيت الصلاة</string>
+    <string name="greeting_salam">السلام عليكم</string>
+    <string name="greeting_subtitle">طاب يومك بذكر الله</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_sections">الأقسام</string>
+    <string name="nav_tasbih">المسبحة</string>
+    <string name="nav_about">حول</string>
+
+    <!-- Offline / Status -->
+    <string name="status_offline_title">تصفح دون إنترنت</string>
+    <string name="status_offline_desc">المواقيت والأذكار تعمل محلياً بدقة عالية</string>
+    <string name="status_offline_pill">يعمل دون إنترنت</string>
+
+    <!-- Home screen -->
+    <string name="prayer_next_label">الصلاة القادمة</string>
+    <string name="prayer_remaining_prefix">المتبقي</string>
+    <string name="prayer_times_title">مواقيت الصلاة</string>
+    <string name="prayer_view_all">عرض الكل</string>
+    <string name="prayer_fajr">الفجر</string>
+    <string name="prayer_sunrise">الشروق</string>
+    <string name="prayer_dhuhr">الظهر</string>
+    <string name="prayer_asr">العصر</string>
+    <string name="prayer_maghrib">المغرب</string>
+    <string name="prayer_isha">العشاء</string>
+    <string name="prayer_change_city">تغيير المدينة</string>
+
+    <string name="daily_dhikr_title">ذكر اليوم</string>
+    <string name="daily_dhikr_next">ذكر آخر</string>
+    <string name="daily_dhikr_copy">نسخ الذكر</string>
+    <string name="daily_dhikr_share">مشاركة</string>
+    <string name="dhikr_copied_toast">تم نسخ الذكر إلى الحافظة</string>
+
+    <string name="quick_access_title">الوصول السريع</string>
+    <string name="quick_quran">القرآن الكريم</string>
+    <string name="quick_adhkar">الأذكار</string>
+    <string name="quick_tasbih">المسبحة</string>
+
+    <string name="daily_progress_title">متابعة عبادات اليوم</string>
+    <string name="daily_progress_subtitle">تابع صلواتك ووردك اليومي بهدوء واستمرارية</string>
+    <string name="daily_progress_open">فتح المتابعة</string>
+
+    <!-- Sections -->
+    <string name="sections_header">الأقسام الرئيسية</string>
+    <string name="sections_subtitle">كل ما تحتاجه في يومك المسلم في مكان واحد</string>
+    <string name="section_quran_title">القرآن الكريم</string>
+    <string name="section_quran_desc">تلاوة هادئة لسور مختارة موثوقة مع تكبير الخط</string>
+    <string name="section_adhkar_title">أذكار الصباح والمساء</string>
+    <string name="section_adhkar_desc">أذكار صحيحة من حصن المسلم مع عداد تفاعلي</string>
+    <string name="section_tasbih_title">المسبحة الإلكترونية</string>
+    <string name="section_tasbih_desc">عداد تسبيح هادئ مع اهتزاز خفيف وحفظ تلقائي</string>
+    <string name="section_prayer_title">مواقيت الصلاة</string>
+    <string name="section_prayer_desc">حساب فلكي محلي دقيق يعمل دون اتصال بالإنترنت</string>
+    <string name="section_duas_title">الأدعية المأثورة</string>
+    <string name="section_duas_desc">مجموعة منتقاة من الأدعية القرآنية والنبوية الصحيحة</string>
+    <string name="section_wird_title">الورد اليومي</string>
+    <string name="section_wird_desc">خطة قراءة يومية منظمة وحفظ التقدم</string>
+    <string name="section_tracker_title">متابعة الإنجازات والعبادات</string>
+    <string name="section_tracker_desc">تتبع الصلوات الخمس والأذكار والسنن اليومية</string>
+
+    <!-- Common Actions & Accessibility -->
+    <string name="action_back">رجوع</string>
+    <string name="action_reset">إعادة ضبط</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_done">تم</string>
+    <string name="action_tap_to_count">اضغط للتسبيح</string>
+    <string name="cd_hero_background">خلفية معمارية إسلامية باللون الأخضر الزمردي والذهبي</string>
+    <string name="cd_app_emblem">شعار تطبيق رفيق المسلم</string>
+    <string name="cd_location_icon">المدينة المختارة</string>
+    <string name="cd_font_increase">تكبير الخط</string>
+    <string name="cd_font_decrease">تصغير الخط</string>
+
+    <!-- About Screen -->
+    <string name="about_title">حول التطبيق</string>
+    <string name="about_app_name">تطبيق رفيق المسلم</string>
+    <string name="about_founder_label">المؤسس</string>
+    <string name="about_founder_name">أنس غنيم</string>
+    <string name="about_version_label">الإصدار</string>
+    <string name="about_version_value">1.0 — المرحلة الأولى</string>
+    <string name="about_stage_note">تم بناء الهيكل الأساسي والواجهة الرئيسية مع الوظائف الجوهرية للعمل دون إنترنت تمهيداً للمراحل القادمة بعد الاختبار.</string>
+    <string name="about_sources_title">المصادر والمنهجية</string>
+    <string name="about_sources_body">يعتمد التطبيق على نصوص قرآنية موثوقة بالرسم الواضح وأذكار وأدعية صحيحة من حصن المسلم والصحيحين، وتُحسب مواقيت الصلاة فلكياً محلياً دون الحاجة لمفاتيح API أو خدمات مدفوعة.</string>
+    <string name="about_privacy_title">الخصوصية والاستقلالية</string>
+    <string name="about_privacy_body">تُحفظ إعداداتك ومدينتك وتقدمك محلياً على جهازك فقط. التطبيق خالٍ من الإعلانات المزعجة والميزات الوهمية.</string>
+
+    <!-- Stage Notes -->
+    <string name="quran_stage_note">المرحلة الأولى تتضمن سوراً مختارة موثوقة (الفاتحة، الإخلاص، الفلق، الناس، وآية الكرسي) للتجربة والتحقق قبل إضافة المصحف الكامل في المرحلة التالية.</string>
+    <string name="adhkar_morning">أذكار الصباح</string>
+    <string name="adhkar_evening">أذكار المساء</string>
+    <string name="tasbih_total_label">إجمالي التسبيحات</string>
+    <string name="tasbih_target_label">الهدف</string>
+    <string name="tasbih_unlimited">مفتوح</string>
+    <string name="tasbih_completed">تقبل الله طاعتك</string>
+    <string name="tracker_completed_format">أتممت %1$d من %2$d</string>
+    <string name="city_picker_title">اختر المدينة</string>
+    <string name="method_label">طريقة الحساب</string>
+    <string name="no_share_app">لا يوجد تطبيق متاح للمشاركة</string>
+</resources>
